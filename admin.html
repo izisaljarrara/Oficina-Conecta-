@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administração | Oficina Conecta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="container navegacao">
+            <a href="index.html" class="logo">
+                Oficina<span>Conecta</span>
+            </a>
+
+            <nav>
+                <a href="index.html">Voltar ao início</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="admin">
+        <div class="container">
+
+            <div class="admin-titulo">
+                <span class="etiqueta">PAINEL DE CONTROLE</span>
+                <h1>Área administrativa</h1>
+                <p>Gerencie os serviços e atualize o andamento dos reparos.</p>
+            </div>
+
+            <section class="admin-card">
+                <h2>Cadastrar novo serviço</h2>
+
+                <form id="formCadastro">
+
+                    <label for="codigoServico">Código do serviço</label>
+                    <input type="text" id="codigoServico"
+                        placeholder="Ex.: OFC-2026-002" required>
+
+                    <label for="cliente">Nome do cliente</label>
+                    <input type="text" id="cliente"
+                        placeholder="Nome completo" required>
+
+                    <label for="veiculo">Veículo</label>
+                    <input type="text" id="veiculo"
+                        placeholder="Ex.: Toyota Corolla" required>
+
+                    <label for="placa">Placa</label>
+                    <input type="text" id="placa"
+                        placeholder="Ex.: ABC-1234" required>
+
+                    <label for="statusServico">Status inicial</label>
+                    <select id="statusServico" required>
+                        <option value="Veículo recebido">Veículo recebido</option>
+                        <option value="Em diagnóstico">Em diagnóstico</option>
+                        <option value="Em reparo">Em reparo</option>
+                        <option value="Serviço concluído">Serviço concluído</option>
+                    </select>
+
+                    <label for="observacao">Observação inicial</label>
+                    <textarea id="observacao"
+                        placeholder="Descreva a situação do veículo."
+                        required></textarea>
+
+                    <button type="submit" class="botao-principal">
+                        Cadastrar serviço
+                    </button>
+
+                    <div id="mensagemAdmin" aria-live="polite"></div>
+                </form>
+            </section>
+
+            <section class="admin-card">
+                <h2>Atualizar serviço</h2>
+
+                <form id="formAtualizacao">
+                    <label for="codigoAtualizacao">Código do serviço</label>
+                    <input type="text" id="codigoAtualizacao"
+                        placeholder="Digite o código" required>
+
+                    <label for="novoStatus">Novo status</label>
+                    <select id="novoStatus" required>
+                        <option value="Veículo recebido">Veículo recebido</option>
+                        <option value="Em diagnóstico">Em diagnóstico</option>
+                        <option value="Em reparo">Em reparo</option>
+                        <option value="Serviço concluído">Serviço concluído</option>
+                    </select>
+
+                    <label for="novaObservacao">Nova observação</label>
+                    <textarea id="novaObservacao"
+                        placeholder="Informe a atualização do reparo."
+                        required></textarea>
+
+                    <button type="submit" class="botao-principal">
+                        Salvar atualização
+                    </button>
+
+                    <div id="mensagemAtualizacao" aria-live="polite"></div>
+                </form>
+            </section>
+
+            <section class="admin-card">
+                <h2>Serviços cadastrados</h2>
+                <div id="listaServicos"></div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Oficina Conecta — Painel administrativo.</p>
+    </footer>
+
+    <script src="../src/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Acompanhe o andamento do reparo do seu veículo.">
+    <title>Oficina Conecta | Acompanhe seu veículo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="container navegacao">
+            <a href="#" class="logo">Oficina<span>Conecta</span></a>
+
+            <nav>
+                <a href="#inicio">Início</a>
+                <a href="#consulta">Consultar serviço</a>
+                <a href="#sobre">Sobre</a>
+               <a href="admin.html" class="botao-admin">Área administrativa</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="container hero-conteudo">
+                <div class="hero-texto">
+                    <span class="etiqueta">TRANSPARÊNCIA E CONFIANÇA</span>
+
+                    <h1>Seu veículo em boas mãos. <span>Você sempre informado.</span></h1>
+
+                    <p>
+                        Acompanhe o andamento do serviço do seu veículo
+                        de maneira simples, rápida e transparente.
+                    </p>
+
+                    <a href="#consulta" class="botao-principal">
+                        Acompanhar meu veículo
+                    </a>
+                </div>
+
+                <div class="hero-imagem">
+                    <div class="icone-carro">🚘</div>
+                    <h3>Informação em cada etapa.</h3>
+                    <p>Seu acompanhamento começa aqui.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="consulta" id="consulta">
+            <div class="container consulta-card">
+                <span class="etiqueta">ACOMPANHAMENTO ONLINE</span>
+                <h2>Onde está seu veículo?</h2>
+                <p>Digite o código de serviço fornecido pela oficina.</p>
+
+                <form id="formConsulta">
+                    <label for="codigo">Código do serviço</label>
+                    <div class="campo-consulta">
+                        <input
+                            type="text"
+                            id="codigo"
+                            placeholder="Ex.: OFC-2026-001"
+                            required
+                        >
+                        <button type="submit">Consultar</button>
+                    </div>
+                </form>
+
+                <div id="resultado" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section class="sobre" id="sobre">
+            <div class="container">
+                <h2>Mais tranquilidade durante o reparo.</h2>
+                <p>
+                    O Oficina Conecta aproxima a oficina do cliente,
+                    permitindo acompanhar as atualizações do serviço
+                    sem precisar entrar em contato repetidamente.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Oficina Conecta — Acompanhe. Confie. Conecte.</p>
+    </footer>
+
+    <script src="../src/script.js"></script>
+</body>
+</html>

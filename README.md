@@ -45,6 +45,16 @@ Desenvolver um webserviço com interface intuitiva que permita aos clientes cons
 - **RNF04:** Apresentar mensagens de confirmação e erro durante as operações.
 - **RNF05:** Oferecer navegação simples e intuitiva.
 
+
+## 🔗 Links do Projeto
+
+- **Aplicação publicada (Base44):** https://oficina-conecta-go.base44.app
+- **IdeaMap — Planejamento da ideia:** https://ideamap.ai/join/lgjnzp98uooc54g
+- **Miro — Sitemap e User Flow:** https://miro.com/app/board/uXjVEG3qdUE=/?share_link_id=751181956477
+
+
+
+
 ## 6. Arquitetura da informação
 
 A arquitetura do Oficina Conecta foi planejada no Miro, contemplando a organização das páginas e os caminhos de navegação dos usuários.
@@ -65,7 +75,9 @@ O projeto foi desenvolvido utilizando a plataforma Base44, com publicação de u
 
 https://oficina-conecta-go.base44.app
 
+
 Também foi desenvolvida uma versão complementar utilizando HTML, CSS e JavaScript no Visual Studio Code.
+no qual os arquivos já se encontram aqui!
 
 ## 8. Aplicação das 10 Heurísticas de Nielsen
 
